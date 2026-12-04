@@ -1,5 +1,9 @@
 # LZ-Q1L 机器狗：实机接入与训练归档
 
+当前平地直行部署使用 [model2400 部署包](deployment/lz_q1l_flat2400/README.md)。请从包内 README 的离线验证与板端标定步骤开始。
+
+## 2026-11-05 历史交接
+
 当前入口是 [新 agent 接手说明](deployment/HANDOFF.md)。2026-11-05 选定的直行 baseline 已随仓库保存，克隆后可以直接校验、离线推理，并准备只读 ROS2 状态采集。
 
 ```bash

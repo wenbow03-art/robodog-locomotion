@@ -1,5 +1,9 @@
 # LZ-Q1L agent handoff
 
+当前平地直行部署使用 [model2400 部署包](deployment/lz_q1l_flat2400/README.md)。请从包内 README 的离线验证与板端标定步骤开始。
+
+## 2026-11-05 历史交接
+
 Read `deployment/HANDOFF.md` first, then `deployment/lz_q1l_straight_20261105/README.md`.
 Paths in executable deployment tools are relative to the checkout; do not depend on the original server or chat history.
 
